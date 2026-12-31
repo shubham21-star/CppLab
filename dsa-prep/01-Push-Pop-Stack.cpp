@@ -5,14 +5,17 @@ using namespace std;
     int stack[MAX];
     int top = -1;
 
-    void push(int value) 
+    void push() 
     {
+        int value;
         if (top == MAX - 1) 
         {
             cout << "Stack Overflow" << endl;
         } 
         else 
         {
+            cout << "Enter the Value : ";
+            cin >> value;
             stack[++top] = value;
             cout << value << " pushed into stack" << endl;
         }
@@ -63,9 +66,13 @@ using namespace std;
 int main() {
     
     cout << "\n=======PUSH=======\n" ;
-    push(10);
-    push(20);
-    push(30);
+
+    for(int i=0; i<5;i++)
+    {
+    
+    push();
+    }
+    
     display();
 
     cout << "\n=======PEEk=======\n" ;
